@@ -356,32 +356,6 @@ ssh -o BatchMode=yes 别名 "echo OK"
 - 不要把密码或私钥发在对话里；需要服务器操作时，给我一条可在控制台网页终端粘贴的命令，我自己执行
 ```
 
-### 本次实际填写的示例
-
-```text
-帮我配置 SSH 免密登录，并让 VSCode Remote-SSH 能用。
-
-【服务器】
-- 腾讯云轻量应用服务器，公网 IP 123.206.98.125
-- 刚重置，系统 Ubuntu 24.04 LTS
-- OrcaTerm 网页终端进去是 ubuntu@VM-0-2-ubuntu
-- SSH 端口应该是默认 22
-- 认证方式：控制台网页终端粘贴公钥，我不提供密码
-
-【本地】
-- Windows，本地还没有 SSH 密钥，帮我生成一对
-- Host 别名用 TencentCloud-CVM
-- 需要 VSCode Remote-SSH
-
-【授权与边界】
-- 可以改本地 ~/.ssh/config 和 known_hosts，其他 Host 不要动
-- 服务器端只需要把公钥写进 ubuntu 用户的 authorized_keys，不要改 sshd_config
-- 改之前备份现有 config
-
-【验证与汇报】
-- 改完验证免密登录，告诉我改了哪些文件、最终生效参数、VSCode 里怎么连
-```
-
 ### 一句话版本
 
 ```text
